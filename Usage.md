@@ -46,9 +46,11 @@ protected void onCreate(Bundle savedInstanceState) {
    View sampleView = 
       DynamicView.createView(this, jsonObject, viewParent, SampleViewHolder.class);
 /*
-   The tag's class is SampleViewHolder. The variables that ~Annotated~ `@DynamicViewId`
-   will be the reference to the actual view created with id (that is the argument of the annotation)
-   In this example the json contains a view with id "testClick" and the View return in clickableView
+   The tag's class is SampleViewHolder. 
+   The variables that Annotated @DynamicViewId will be the reference,
+   to the actual view created, with id (that is the argument of the annotation).
+   In this example the json contains a view with id "testClick"
+   and the View return in clickableView
 */
    ((SampleViewHolder) sampleView.getTag())
       .clickableView.setOnClickListener( /* attach to click listener */ );
