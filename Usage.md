@@ -5,7 +5,8 @@ create and attach view in the activity
 ```java
 JSONObject jsonObject = ... // load from network, sdcard etc
 View sampleView = DynamicView.createView(this, jsonObject);
-sampleView.setLayoutParams(new WindowManager.LayoutParams(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT));
+sampleView.setLayoutParams(
+   new WindowManager.LayoutParams(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT));
 setContentView(sampleView);
 ```
 
@@ -45,7 +46,8 @@ protected void onCreate(Bundle savedInstanceState) {
       In this example the json contains a view with id "testClick" and the View return in clickableView
    */
    View sampleView = DynamicView.createView(this, jsonObject, viewParent, SampleViewHolder.class);
-   ((SampleViewHolder) sampleView.getTag()).clickableView.setOnClickListener( /* attach to click listener */ );
+   ((SampleViewHolder) sampleView.getTag())
+      .clickableView.setOnClickListener( /* attach to click listener */ );
 
 }
 ```
