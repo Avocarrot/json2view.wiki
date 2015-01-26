@@ -6,7 +6,9 @@ create and attach view in the activity
 JSONObject jsonObject = ... // load from network, sdcard etc
 View sampleView = DynamicView.createView(this, jsonObject);
 sampleView.setLayoutParams(
-   new WindowManager.LayoutParams(WindowManager.LayoutParams.MATCH_PARENT, WindowManager.LayoutParams.MATCH_PARENT));
+   new WindowManager.LayoutParams(
+      WindowManager.LayoutParams.MATCH_PARENT,
+      WindowManager.LayoutParams.MATCH_PARENT));
 setContentView(sampleView);
 ```
 
@@ -45,7 +47,8 @@ protected void onCreate(Bundle savedInstanceState) {
       will be the reference to the actual view created that has the id (that is argument in the annotation)
       In this example the json contains a view with id "testClick" and the View return in clickableView
    */
-   View sampleView = DynamicView.createView(this, jsonObject, viewParent, SampleViewHolder.class);
+   View sampleView = 
+      DynamicView.createView(this, jsonObject, viewParent, SampleViewHolder.class);
    ((SampleViewHolder) sampleView.getTag())
       .clickableView.setOnClickListener( /* attach to click listener */ );
 
