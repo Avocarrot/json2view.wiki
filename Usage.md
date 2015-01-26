@@ -42,13 +42,14 @@ protected void onCreate(Bundle savedInstanceState) {
    setContentView(R.layout.main);
    ViewParent viewParent = (ViewParent) findViewById(R.id.parent_view_id)
    JSONObject jsonObject = ... // load from network, sdcard etc
-   /* attach the view from the json in parent and add a tag in sampleView.
-      The tag's class is SampleViewHolder and the object that Annotated @DynamicViewId 
-      will be the reference to the actual view created that has the id (that is argument in the annotation)
-      In this example the json contains a view with id "testClick" and the View return in clickableView
-   */
+   /* attach the view from the json in parent and add a tag in sampleView. */
    View sampleView = 
       DynamicView.createView(this, jsonObject, viewParent, SampleViewHolder.class);
+/*
+   The tag's class is SampleViewHolder. The variables that ~Annotated~ `@DynamicViewId`
+   will be the reference to the actual view created with id (that is the argument of the annotation)
+   In this example the json contains a view with id "testClick" and the View return in clickableView
+*/
    ((SampleViewHolder) sampleView.getTag())
       .clickableView.setOnClickListener( /* attach to click listener */ );
 
