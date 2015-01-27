@@ -8,3 +8,6 @@ In this section you can find which attributes of android views area available an
 
 ### [Types](https://github.com/Avocarrot/koukouroukou/wiki/Types)
 In this section you can find which types are compatible with properties
+
+### [Xml 2 Json](https://github.com/Avocarrot/koukouroukou/wiki/xml-to-json)
+Check some example how to convert android xml to valid for json2view json files 
