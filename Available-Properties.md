@@ -11,3 +11,6 @@
 | ` ` | ref | ```{"name":"background", "type":"ref", "value":"drawable_name_in_res_folder"}``` |
 | ` ` | base64 | ```{"name":"background", "type":"base64", "value":"BASE64_ENCODE_OF_PNG_IMAGE"}``` |
 | ` ` | drawable | ```{"name":"background", "type":"drawable", "value": {"CORNER": "10dp|10dp|10dp|10dp|10dp|10dp|10dp|10dp", "STROKECOLOR": "#c3c4c8", "STROKESIZE": "2dp", "COLOR": "#FFFFFF" }}``` |
+| `enabled` | boolean | ```{"name":"enabled", "type":"boolean", "value":"true"}``` |
+| `selected` | boolean | ```{"name":"selected", "type":"boolean", "value":"t"}``` |
+| `clickable` | boolean | ```{"name":"clickable", "type":"boolean", "value":"0"}``` |
