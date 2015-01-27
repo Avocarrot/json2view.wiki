@@ -28,16 +28,21 @@
 | `maxLines` | integer | ```{"name":"maxLines", "type":"integer", "value":"3"}``` |
 | `gravity` | integer | ```{"name":"gravity", "type":"integer", "value":"16"}``` <br/> Values from [Gravity](http://developer.android.com/reference/android/view/Gravity.html) eg 16 for CENTER_VERTICAL |
 | ` ` | string | ```{"name":"gravity", "type":"string", "value":"CENTER_VERTICAL"}``` <br/> Constants name from [Gravity](http://developer.android.com/reference/android/view/Gravity.html) |
-| `drawableTop` <br/> `drawableBottom` <br/> `drawableLeft` <br/> `drawableRight` | dimen | ```{"name":"drawableTop", "type":"base64", "value":"Base64_Encode_of_image"}``` |
+| `drawableTop` <br/> `drawableBottom` <br/> `drawableLeft` <br/> `drawableRight` | dimen | ```{"name":"drawableTop", "type":"base64", "value":"Base64EncodedImage"}``` |
 
 ## Image View
 | Name | Type | Example |
 | :-------------: | :-----------: | ----------- |
-
+| `src` | ref | ```{"name":"src", "type":"ref", "value":"drawadle_name_from_res"}``` |
+| ` ` | base64 | ```{"name":"src", "type":"base64", "value":"Base64EncodedImage"}``` |
+| `scaletype` | string | ```{"name":"scaletype", "type":"string", "value":"CENTER_CROP"}``` <br/> Enum Value from [ImageView.ScaleType](http://developer.android.com/reference/android/widget/ImageView.ScaleType.html) |
+| `adjustviewbounds` | boolean | ```{"name":"adjustviewbounds", "type":"boolean", "value":"f"}``` |
 
 ## ViewGroup (LinearLayout / RelativeLayout)
 | Name | Type | Example |
 | :-------------: | :-----------: | ----------- |
+|`layout_above`<br/>`layout_alignBaseline`<br/>`layout_alignBottom`<br/>`layout_alignEnd`<br/>`layout_alignLeft`<br/>`layout_alignRight`<br/>`layout_alignStart`<br/>`layout_alignTop`<br/>`layout_below`<br/>`layout_toEndof`<br/>`layout_toLeftof`<br/>`layout_toRightof`<br/>`layout_toStartof` | ref | ```{"name":"layout_below", "type":"ref", "value":"idOfOtherViewInSameReativeLayout"}``` |
+|`layout_alignParentBottom`<br/>`layout_alignParentEnd`<br/>`layout_alignParentLeft`<br/>`layout_alignParentRight`<br/>`layout_alignParentStart`<br/>`layout_alignParentTop`<br/>`layout_alignWithParentIfMissing`<br/>`layout_centeHorizontal`<br/>`layout_centerInParent`<br/>`layout_centerVertical` | boolean | ```{"name":"layout_alignParentBottom", "type":"boolean", "value":"true"}``` |
 
 
 ## General (experimental)
