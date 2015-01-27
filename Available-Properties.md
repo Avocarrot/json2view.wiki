@@ -7,3 +7,7 @@
 | `id` | ref | ```{"name":"id", "type":"ref", "value":"closeBtn"}``` |
 | `padding_left` <br/> `padding_right` <br/> `padding_top` <br/> `padding_bottom` <br/> `padding` | dimen | ```{"name":"padding", "type":"dimen", "value":"8dp"}``` |
 | `layout_marginLeft` <br/> `layout_marginRight` <br/> `layout_marginTop` <br/> `layout_marginBottom` <br/> `layout_margin` | dimen | ```{"name":"layout_margin", "type":"dimen", "value":"16dp"}``` |
+| `background` | color | ```{"name":"background", "type":"color", "value":"#00FF00"}``` |
+| `` | ref | ```{"name":"background", "type":"ref", "value":"drawable_name_in_res_folder"}``` |
+| `` | base64 | ```{"name":"background", "type":"drawable ", "value":"PNG_IMAGE_ENCODE_WITH_BASE64"}``` |
+| `` | drawable | ```{"name":"background", "type":"drawable ", "value":""}``` |
