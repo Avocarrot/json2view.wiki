@@ -1,6 +1,16 @@
 # Usage
 
 #### example 00 
+create and attach view in the specific Parent (created from xml)
+```java
+/* load xml layout */
+setContentView(R.layout.main);
+ViewParent viewParent = (ViewParent) findViewById(R.id.parent_view_id)
+JSONObject jsonObject = ... // load from network, sdcard etc
+View sampleView = DynamicView.createView(this, jsonObject, viewParent);
+```
+
+#### example 01 
 create and attach view in the activity
 ```java
 JSONObject jsonObject = ... // load from network, sdcard etc
@@ -10,16 +20,6 @@ sampleView.setLayoutParams(
       WindowManager.LayoutParams.MATCH_PARENT,
       WindowManager.LayoutParams.MATCH_PARENT));
 setContentView(sampleView);
-```
-
-#### example 01 
-create and attach view in the specific Parent (created from xml)
-```java
-/* load xml layout */
-setContentView(R.layout.main);
-ViewParent viewParent = (ViewParent) findViewById(R.id.parent_view_id)
-JSONObject jsonObject = ... // load from network, sdcard etc
-View sampleView = DynamicView.createView(this, jsonObject, viewParent);
 ```
 
 #### example 02 
