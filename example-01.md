@@ -1,3 +1,5 @@
+![output](https://github.com/Avocarrot/koukouroukou/blob/master/example_assets/test01.png)
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
 <RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
