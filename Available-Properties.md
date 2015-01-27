@@ -48,6 +48,7 @@
 | `orientation` | integer | ```{"name":"orientation", "type":"integer", "value":"0"}``` <br> <ul><li>0 : horizontal</li><li>1 : vertical</li></ul> |
 | ` ` | string | ```{"name":"orientation", "type":"string", "value":"HORIZONTAL"}``` <br> value : `"HORIZONTAL"` \| `"VERTICAL"` |
 
-## General (experimental)
+## Generic (experimental)
 | Name | Type | Example |
 | :-------------: | :-----------: | ----------- |
+| Function | json | ```{ "name": "function", "type": "json", "value": { "function":"setMax", "args":[ {"primitive":"Integer" , "value":"10"} ] } }``` <br/> to call .setMax(10) of the new created View
