@@ -45,8 +45,8 @@
 |`layout_alignParentBottom`<br/>`layout_alignParentEnd`<br/>`layout_alignParentLeft`<br/>`layout_alignParentRight`<br/>`layout_alignParentStart`<br/>`layout_alignParentTop`<br/>`layout_alignWithParentIfMissing`<br/>`layout_centeHorizontal`<br/>`layout_centerInParent`<br/>`layout_centerVertical` | boolean | ```{"name":"layout_alignParentBottom", "type":"boolean", "value":"true"}``` |
 | `layout_gravity` | integer | ```{"name":"layout_gravity", "type":"integer", "value":"16"}``` <br/> Values from [Gravity](http://developer.android.com/reference/android/view/Gravity.html) eg 16 for CENTER_VERTICAL |
 | ` ` | string | ```{"name":"layout_gravity", "type":"string", "value":"CENTER_VERTICAL"}``` <br/> Constants name from [Gravity](http://developer.android.com/reference/android/view/Gravity.html) |
-| `orientation` | integer | ```{"name":"orientation", "type":"integer", "value":"0"}``` <br> <li><ul>0 : horizontal</ul><ul>1 : vertical</ul></li> |
-| ` ` | string | ```{"name":"orientation", "type":"string", "value":"HORIZONTAL"}``` <br> value : "HORIZONTAL" | "VERTICAL" |
+| `orientation` | integer | ```{"name":"orientation", "type":"integer", "value":"0"}``` <br> <ul><li>0 : horizontal</li><li>1 : vertical</li></ul> |
+| ` ` | string | ```{"name":"orientation", "type":"string", "value":"HORIZONTAL"}``` <br> value : "HORIZONTAL" \| "VERTICAL" |
 
 ## General (experimental)
 | Name | Type | Example |
