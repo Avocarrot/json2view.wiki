@@ -51,4 +51,4 @@
 ## Generic (experimental)
 | Name | Type | Example |
 | :-------------: | :-----------: | ----------- |
-| Function | json | ```{ "name": "function", "type": "json", "value": { "function":"setMax", "args":[ {"primitive":"Integer" , "value":"10"} ] } }``` <br/> to call .setMax(10) of the new created View
+| Function | json | ```{ "name": "function", "type": "json", "value": { "function":"setMax", "args":[ {"primitive":"Integer" , "value":"10"} ] } }``` <br/> to call setMax function with argument 10 of the new created View (eg seekBar.setMax(10) if the property belongs to widget "SeekBar")
