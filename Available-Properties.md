@@ -1,4 +1,4 @@
-# Available Properties
+## Any View
 
 | Name | Type | Example |
 | :-------------: | :-----------: | ----------- |
@@ -14,3 +14,19 @@
 | `enabled` | boolean | ```{"name":"enabled", "type":"boolean", "value":"true"}``` |
 | `selected` | boolean | ```{"name":"selected", "type":"boolean", "value":"t"}``` |
 | `clickable` | boolean | ```{"name":"clickable", "type":"boolean", "value":"0"}``` |
+
+## Text View
+| Name | Type | Example |
+| :-------------: | :-----------: | ----------- |
+
+## Image View
+| Name | Type | Example |
+| :-------------: | :-----------: | ----------- |
+
+## ViewGroup (LinearLayout / RelativeLayout)
+| Name | Type | Example |
+| :-------------: | :-----------: | ----------- |
+
+## General (experimental)
+| Name | Type | Example |
+| :-------------: | :-----------: | ----------- |
