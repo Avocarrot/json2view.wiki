@@ -3,5 +3,5 @@
 ### [Usage](https://github.com/Avocarrot/koukouroukou/wiki/Usage)
 In this section you can find examples of convertiing a json to a view
 
-### [Available Android View Properties](https://github.com/Avocarrot/koukouroukou/wiki/Available-Properties)
+### [Available Properties](https://github.com/Avocarrot/koukouroukou/wiki/Available-Properties)
 In this section you can find which attributes of android views area available and how to load any type of property
