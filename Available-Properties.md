@@ -1,3 +1,4 @@
 # Available Properties
 
-## Every View
+| Name | Type |
+| ------------- | ----------- |
