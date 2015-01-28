@@ -1,56 +1,47 @@
 ![output](https://github.com/Avocarrot/json2view/blob/master/example_assets/test01.png)
 
+## before ##
+
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
-    android:orientation="vertical"
-    android:background="#f0000f">
+    android:orientation="vertical">
 
-    <TextView
+    <Button
         android:layout_width="wrap_content"
         android:layout_height="wrap_content"
-        android:layout_below="@+id/top_left"
-        android:layout_toRightOf="@+id/top_left"
-        android:layout_above="@+id/bottom_right"
-        android:layout_toLeftOf="@+id/bottom_right"
-        android:text="Hello Avocarrot"
-        android:textSize="20sp"
-        android:gravity="center"
-        android:textColor="#dedede"
-        android:background="#99D0D0D0" />
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:minWidth="250dp"
+        android:text="menu 01" />
 
-    <View
-        android:id="@+id/top_left"
-        android:layout_width="50dp"
-        android:layout_height="50dp"
-        android:layout_alignParentLeft="true"
-        android:layout_alignParentTop="true"
-        android:background="#000000"/>
-    <View
-        android:id="@+id/top_right"
-        android:layout_width="50dp"
-        android:layout_height="50dp"
-        android:layout_alignParentRight="true"
-        android:layout_alignParentTop="true"
-        android:background="#000000"/>
-    <View
-        android:id="@+id/bottom_left"
-        android:layout_width="50dp"
-        android:layout_height="50dp"
-        android:layout_alignParentLeft="true"
-        android:layout_alignParentBottom="true"
-        android:background="#000000"/>
-    <View
-        android:id="@+id/bottom_right"
-        android:layout_width="50dp"
-        android:layout_height="50dp"
-        android:layout_alignParentRight="true"
-        android:layout_alignParentBottom="true"
-        android:background="#000000"/>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:minWidth="250dp"
+        android:text="menu 02" />
 
-</RelativeLayout>
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:minWidth="250dp"
+        android:text="menu 03" />
+
+    <Button
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_gravity="center"
+        android:layout_margin="10dp"
+        android:minWidth="250dp"
+        android:text="menu 04" />
+
+</LinearLayout>
 ```
 
 ```javascript
@@ -68,187 +59,128 @@
 			"name": "layout_height"
 		},
 		{
-			"value": "top_left",
-			"type": "ref",
-			"name": "layout_below"
+			"value": "center",
+			"type": "string",
+			"name": "layout_gravity"
 		},
 		{
-			"value": "top_left",
-			"type": "ref",
-			"name": "layout_toRightOf"
+			"value": "10dp",
+			"type": "dimen",
+			"name": "layout_margin"
 		},
 		{
-			"value": "bottom_right",
-			"type": "ref",
-			"name": "layout_above"
+			"value": "250dp",
+			"type": "dimen",
+			"name": "minWidth"
 		},
 		{
-			"value": "bottom_right",
-			"type": "ref",
-			"name": "layout_toLeftOf"
-		},
-		{
-			"value": "Hello Avocarrot",
+			"value": "menu 01",
 			"type": "string",
 			"name": "text"
+		}],
+		"widget": "Button"
+	},
+	{
+		"views": [],
+		"properties": [{
+			"value": "wrap_content",
+			"type": "dimen",
+			"name": "layout_width"
 		},
 		{
-			"value": "20sp",
+			"value": "wrap_content",
 			"type": "dimen",
-			"name": "textSize"
+			"name": "layout_height"
 		},
 		{
 			"value": "center",
 			"type": "string",
-			"name": "gravity"
+			"name": "layout_gravity"
 		},
 		{
-			"value": "#dedede",
-			"type": "color",
-			"name": "textColor"
+			"value": "10dp",
+			"type": "dimen",
+			"name": "layout_margin"
 		},
 		{
-			"value": "#99D0D0D0",
-			"type": "color",
-			"name": "background"
+			"value": "250dp",
+			"type": "dimen",
+			"name": "minWidth"
+		},
+		{
+			"value": "menu 02",
+			"type": "string",
+			"name": "text"
 		}],
-		"widget": "TextView"
+		"widget": "Button"
 	},
 	{
 		"views": [],
 		"properties": [{
-			"value": "top_left",
-			"type": "ref",
-			"name": "id"
-		},
-		{
-			"value": "50dp",
+			"value": "wrap_content",
 			"type": "dimen",
 			"name": "layout_width"
 		},
 		{
-			"value": "50dp",
+			"value": "wrap_content",
 			"type": "dimen",
 			"name": "layout_height"
 		},
 		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentLeft"
+			"value": "center",
+			"type": "string",
+			"name": "layout_gravity"
 		},
 		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentTop"
+			"value": "10dp",
+			"type": "dimen",
+			"name": "layout_margin"
 		},
 		{
-			"value": "#000000",
-			"type": "color",
-			"name": "background"
+			"value": "250dp",
+			"type": "dimen",
+			"name": "minWidth"
+		},
+		{
+			"value": "menu 03",
+			"type": "string",
+			"name": "text"
 		}],
-		"widget": "android.view.View"
+		"widget": "Button"
 	},
 	{
 		"views": [],
 		"properties": [{
-			"value": "top_right",
-			"type": "ref",
-			"name": "id"
-		},
-		{
-			"value": "50dp",
+			"value": "wrap_content",
 			"type": "dimen",
 			"name": "layout_width"
 		},
 		{
-			"value": "50dp",
+			"value": "wrap_content",
 			"type": "dimen",
 			"name": "layout_height"
 		},
 		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentRight"
+			"value": "center",
+			"type": "string",
+			"name": "layout_gravity"
 		},
 		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentTop"
+			"value": "10dp",
+			"type": "dimen",
+			"name": "layout_margin"
 		},
 		{
-			"value": "#000000",
-			"type": "color",
-			"name": "background"
+			"value": "250dp",
+			"type": "dimen",
+			"name": "minWidth"
+		},
+		{
+			"value": "menu 04",
+			"type": "string",
+			"name": "text"
 		}],
-		"widget": "android.view.View"
-	},
-	{
-		"views": [],
-		"properties": [{
-			"value": "bottom_left",
-			"type": "ref",
-			"name": "id"
-		},
-		{
-			"value": "50dp",
-			"type": "dimen",
-			"name": "layout_width"
-		},
-		{
-			"value": "50dp",
-			"type": "dimen",
-			"name": "layout_height"
-		},
-		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentLeft"
-		},
-		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentBottom"
-		},
-		{
-			"value": "#000000",
-			"type": "color",
-			"name": "background"
-		}],
-		"widget": "android.view.View"
-	},
-	{
-		"views": [],
-		"properties": [{
-			"value": "bottom_right",
-			"type": "ref",
-			"name": "id"
-		},
-		{
-			"value": "50dp",
-			"type": "dimen",
-			"name": "layout_width"
-		},
-		{
-			"value": "50dp",
-			"type": "dimen",
-			"name": "layout_height"
-		},
-		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentRight"
-		},
-		{
-			"value": "true",
-			"type": "BOOLEAN",
-			"name": "layout_alignParentBottom"
-		},
-		{
-			"value": "#000000",
-			"type": "color",
-			"name": "background"
-		}],
-		"widget": "android.view.View"
+		"widget": "Button"
 	}],
 	"properties": [{
 		"value": "match_parent",
@@ -264,12 +196,244 @@
 		"value": "vertical",
 		"type": "string",
 		"name": "orientation"
+	}],
+	"widget": "LinearLayout"
+}
+```
+
+## after ##
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.5"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp"
+            android:layout_weight="0.5"
+            android:text="menu 01" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp"
+            android:layout_weight="0.5"
+            android:text="menu 02" />
+
+    </LinearLayout>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="0.5"
+        android:orientation="horizontal">
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp"
+            android:layout_weight="0.5"
+            android:text="menu 03" />
+
+        <Button
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_margin="10dp"
+            android:layout_weight="0.5"
+            android:text="menu 04" />
+    </LinearLayout>
+
+</LinearLayout>
+```
+
+```javascript
+{
+	"views": [{
+		"views": [{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 01",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		},
+		{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 02",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		}],
+		"properties": [{
+			"value": "match_parent",
+			"type": "dimen",
+			"name": "layout_width"
+		},
+		{
+			"value": "0dp",
+			"type": "dimen",
+			"name": "layout_height"
+		},
+		{
+			"value": "0.5",
+			"type": "float",
+			"name": "layout_weight"
+		},
+		{
+			"value": "horizontal",
+			"type": "string",
+			"name": "orientation"
+		}],
+		"widget": "LinearLayout"
 	},
 	{
-		"value": "#f0000f",
-		"type": "color",
-		"name": "background"
+		"views": [{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 03",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		},
+		{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 04",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		}],
+		"properties": [{
+			"value": "match_parent",
+			"type": "dimen",
+			"name": "layout_width"
+		},
+		{
+			"value": "0dp",
+			"type": "dimen",
+			"name": "layout_height"
+		},
+		{
+			"value": "0.5",
+			"type": "float",
+			"name": "layout_weight"
+		},
+		{
+			"value": "horizontal",
+			"type": "string",
+			"name": "orientation"
+		}],
+		"widget": "LinearLayout"
 	}],
-	"widget": "RelativeLayout"
+	"properties": [{
+		"value": "match_parent",
+		"type": "dimen",
+		"name": "layout_width"
+	},
+	{
+		"value": "match_parent",
+		"type": "dimen",
+		"name": "layout_height"
+	},
+	{
+		"value": "vertical",
+		"type": "string",
+		"name": "orientation"
+	}],
+	"widget": "LinearLayout"
 }
 ```
