@@ -1,5 +1,7 @@
 ![output](https://github.com/Avocarrot/json2view/blob/master/example_assets/test01.png)
 
+Using json2view to reorganize the layout of a screen
+
 ## before ##
 
 ```xml
