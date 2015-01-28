@@ -254,3 +254,186 @@
 
 </LinearLayout>
 ```
+
+```javascript
+{
+	"views": [{
+		"views": [{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 01",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		},
+		{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 02",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		}],
+		"properties": [{
+			"value": "match_parent",
+			"type": "dimen",
+			"name": "layout_width"
+		},
+		{
+			"value": "0dp",
+			"type": "dimen",
+			"name": "layout_height"
+		},
+		{
+			"value": "0.5",
+			"type": "float",
+			"name": "layout_weight"
+		},
+		{
+			"value": "horizontal",
+			"type": "string",
+			"name": "orientation"
+		}],
+		"widget": "LinearLayout"
+	},
+	{
+		"views": [{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 03",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		},
+		{
+			"views": [],
+			"properties": [{
+				"value": "0dp",
+				"type": "dimen",
+				"name": "layout_width"
+			},
+			{
+				"value": "match_parent",
+				"type": "dimen",
+				"name": "layout_height"
+			},
+			{
+				"value": "10dp",
+				"type": "dimen",
+				"name": "layout_margin"
+			},
+			{
+				"value": "0.5",
+				"type": "float",
+				"name": "layout_weight"
+			},
+			{
+				"value": "menu 04",
+				"type": "string",
+				"name": "text"
+			}],
+			"widget": "Button"
+		}],
+		"properties": [{
+			"value": "match_parent",
+			"type": "dimen",
+			"name": "layout_width"
+		},
+		{
+			"value": "0dp",
+			"type": "dimen",
+			"name": "layout_height"
+		},
+		{
+			"value": "0.5",
+			"type": "float",
+			"name": "layout_weight"
+		},
+		{
+			"value": "horizontal",
+			"type": "string",
+			"name": "orientation"
+		}],
+		"widget": "LinearLayout"
+	}],
+	"properties": [{
+		"value": "match_parent",
+		"type": "dimen",
+		"name": "layout_width"
+	},
+	{
+		"value": "match_parent",
+		"type": "dimen",
+		"name": "layout_height"
+	},
+	{
+		"value": "vertical",
+		"type": "string",
+		"name": "orientation"
+	}],
+	"widget": "LinearLayout"
+}
+```
