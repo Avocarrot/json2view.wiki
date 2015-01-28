@@ -19,6 +19,55 @@
 </RelativeLayout>
 ```
 
+```javascript
+{
+	"views": [{
+		"views": [],
+		"properties": [{
+			"value": "wrap_content",
+			"type": "dimen",
+			"name": "layout_width"
+		},
+		{
+			"value": "wrap_content",
+			"type": "dimen",
+			"name": "layout_height"
+		},
+		{
+			"value": "true",
+			"type": "BOOLEAN",
+			"name": "layout_alignParentLeft"
+		},
+		{
+			"value": "true",
+			"type": "BOOLEAN",
+			"name": "layout_alignParentBottom"
+		},
+		{
+			"value": "10dp",
+			"type": "dimen",
+			"name": "layout_margin"
+		},
+		{
+			"value": "Rate us",
+			"type": "string",
+			"name": "text"
+		}],
+		"widget": "Button"
+	}],
+	"properties": [{
+		"value": "match_parent",
+		"type": "dimen",
+		"name": "layout_width"
+	},
+	{
+		"value": "match_parent",
+		"type": "dimen",
+		"name": "layout_height"
+	}],
+	"widget": "RelativeLayout"
+}
+```
 ## after ##
 
 ```xml
