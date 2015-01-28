@@ -1,6 +1,6 @@
 # Welcome to the json2view wiki!
 
-### [Xml 2 JSON Examples](https://github.com/Avocarrot/json2view/wiki/xml-to-json)
+### [Xml 2 JSON Examples](https://github.com/Avocarrot/json2view/wiki/Xml-2-JSON-Examples)
 Check some examples on how to convert android xml into valid json2view json files 
 
 ### [Creating Dynamic Layouts](https://github.com/Avocarrot/json2view/wiki/Creating-Dynamic-Layouts)
