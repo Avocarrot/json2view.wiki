@@ -1,5 +1,5 @@
-### [example 00](https://github.com/Avocarrot/koukouroukou/wiki/example-00) ###
-Change colors and position
+### [0 - Changing Properties](https://github.com/Avocarrot/koukouroukou/wiki/example-00) ###
+Using json2view to change text color, background color and position of a view
 
-### [example 01](https://github.com/Avocarrot/koukouroukou/wiki/example-01) ###
-Competely change layout
+### [1 - Changing Layouts](https://github.com/Avocarrot/koukouroukou/wiki/example-01) ###
+Using json2view to reorganize the layout of a screen
