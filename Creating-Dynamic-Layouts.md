@@ -1,5 +1,3 @@
-# Usage
-
 #### example 00 
 create and attach view in the specific Parent (created from xml)
 ```java
