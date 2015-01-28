@@ -3,7 +3,7 @@
 ### [Xml 2 JSON Examples](https://github.com/Avocarrot/json2view/wiki/xml-to-json)
 Check some examples on how to convert android xml into valid json2view json files 
 
-### [Creating Dynamic Layouts](https://github.com/Avocarrot/json2view/wiki/Usage)
+### [Creating Dynamic Layouts](https://github.com/Avocarrot/json2view/wiki/Creating-Dynamic-Layouts)
 Here are some examples of how to load the json into a view
 
 ### [Available Properties](https://github.com/Avocarrot/json2view/wiki/Available-Properties)
