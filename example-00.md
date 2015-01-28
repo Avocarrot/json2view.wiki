@@ -1,4 +1,4 @@
-![output](https://github.com/Avocarrot/koukouroukou/blob/master/example_assets/test00.png)
+![output](https://github.com/Avocarrot/json2view/blob/master/example_assets/test00.png)
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
