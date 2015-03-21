@@ -6,7 +6,9 @@ Using json2view to change text color, background color and position of a view
 
 ```xml
 <?xml version="1.0" encoding="utf-8"?>
-<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"`* 1. > 
+***
+`
     android:layout_width="match_parent"
     android:layout_height="match_parent">
 
@@ -154,4 +156,4 @@ Using json2view to change text color, background color and position of a view
 	}],
 	"widget": "RelativeLayout"
 }
-```
+```# ## ### [AAA](AAA)
