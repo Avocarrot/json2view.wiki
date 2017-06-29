@@ -22,7 +22,7 @@
 | `text` | string | ```{"name":"id", "type":"string", "value":"Hello World!"}``` |
 | `text` | ref | ```{"name":"id", "type":"ref", "value":"string_id_from_res_string.xml"}``` |
 | `textColor` | color | ```{"name":"textColor", "type":"color", "value":"0xFF00FF00"}``` |
-| `textSize` | dimen | ```{"name":"textSize", "type":"textSize", "value":"13sp"}``` |
+| `textSize` | dimen | ```{"name":"textSize", "type":"dimen", "value":"13sp"}``` |
 | `textStyle` | integer | ```{"name":"textStyle", "type":"integer", "value":"1"}``` <br/> Value are Constants in [Typeface](http://developer.android.com/reference/android/graphics/Typeface.html) <br/> <ul><li>0: normal</li><li>1: bold</li><li>2: italics</li><li>3: bold+italics</li></ul> |
 | `ellipsize` | string | ```{"name":"ellipsize", "type":"string", "value":"MIDDLE"}``` <br/> Enum Value from [TextUtils.TruncateAt](http://developer.android.com/reference/android/text/TextUtils.TruncateAt.html) |
 | `maxLines` | integer | ```{"name":"maxLines", "type":"integer", "value":"3"}``` |
